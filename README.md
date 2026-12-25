@@ -121,4 +121,4 @@ An AI-powered application that collects, categorizes, and summarizes news from R
 
 ---
 
-⭐ *Always learning, building, and improving as a software developer.*
+*Always learning, building, and improving as a software developer.*
